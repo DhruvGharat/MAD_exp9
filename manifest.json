@@ -1,23 +1,22 @@
 {
-    "name": "Flutter App",
-    "short_name": "Flutapp",
-    "start_url": "/MAD_exp9/index.html",
-    "scope": "/MAD_exp9/",
-    "display": "standalone",
-    "background_color": "#FFE902",
-    "theme_color": "#FFE902",
-    "orientation": "portrait-primary",
-    "icons": [
-      {
-        "src": "/MAD_exp9/ganpati1.png",
-        "type": "image/png",
-        "sizes": "72x72"
-      },
-      {
-        "src": "/MAD_exp9/img/flutter_resize2.png",
-        "type": "image/png",
-        "sizes": "144x144",
-        "purpose": "any"
-      }
+    "name":"Flutter App",
+    "short_name":"Flutapp",
+    "start_url":"/index.html",
+    "display":"standalone",
+    "background_color":"#FFE902",
+    "theme_color":"#FFE902",
+    "orientation":"portrait-primary",
+    "icons":[
+        {
+            "src":"ganpati1.png",
+            "type":"image/png",
+            "sizes":"72x72"
+        },
+{
+            "src":"ganpati2.png",
+            "type":"image/png",
+            "sizes":"144x144",
+            "purpose":"any"
+        }
     ]
-  }
+}
