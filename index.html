@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruv Gharat | Portfolio</title>
+    <meta name="description" content="Dhruv Gharat - Web Developer and Tech Enthusiast | Portfolio">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link rel="manifest" href="manifest.json" />
+    <script src="app.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="logo">Dhruv Gharat</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm Dhruv Gharat 👋</h1>
+            <p class="hero-subtitle">Tech Enthusiast & Web Developer</p>
+            <p class="hero-description">Passionate about creating meaningful digital experiences through code and design.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2 data-aos="fade-up">About Me</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="container">
+            <div class="about-content">
+                <div class="about-grid">
+                    <div class="profile-photo" data-aos="fade-right">
+                        <div class="photo-overlay"></div>
+                        <img src="images/profile.jpg" alt="Dhruv Gharat" class="profile-image" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="about-text" data-aos="fade-left">
+                        <div class="text-content">
+                            <p>I'm a 3rd-year Information Technology student at Xavier Institute of Engineering, passionate about turning ideas into digital reality.</p>
+                            <p>I enjoy working on web development projects using HTML, CSS, and JavaScript, and I'm currently learning backend technologies. Apart from tech, I've taken up responsibilities in my department that have helped me grow in collaboration, coordination, and leadership.</p>
+                            <p>I love exploring tech that solves real-world problems, especially in social impact and health domains.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <h2 data-aos="fade-up">Featured Projects</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="container">
+            <div class="projects-grid">
+                <div class="project-card" data-aos="fade-up">
+                    <div class="project-image">
+                        <img src="images/kisan-seva.png" alt="Kisan Seva Project" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Kisan Seva</h3>
+                                <p>Java-MySQL Application</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Kisan Seva</h3>
+                        <p class="project-description">A Java-MySQL app built to help farmers check weather, government schemes, and sell crops. Users can register, list crops, and interact with buyers.</p>
+                        <div class="project-details">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">NetBeans</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-btn">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-image">
+                        <img src="images/ngo-donation.png" alt="NGO Donation System" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>NGO Donation System</h3>
+                                <p>Django Web Platform</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>NGO Donation System</h3>
+                        <p class="project-description">A Django-based web platform for NGOs to receive donations, maintain transparency, and track fund usage.</p>
+                        <div class="project-details">
+                            <div class="tech-stack">
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-btn">GitHub Repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-image">
+                        <img src="images/health-monitor.png" alt="Health Monitoring Dashboard" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div class="project-overlay">
+                            <div class="project-info">
+                                <h3>Health Monitoring Dashboard</h3>
+                                <p>Real-time Monitoring System</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Health Monitoring Dashboard</h3>
+                        <p class="project-description">A real-time health monitoring system that tracks vital signs and provides actionable insights for healthcare professionals.</p>
+                        <div class="project-details">
+                            <div class="tech-stack">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-btn">Coming Soon</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <h2 data-aos="fade-up">Technical Skills</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="container">
+            <div class="skills-grid">
+                <div class="skill-category" data-aos="fade-up">
+                    <div class="skill-header">
+                        <h3>Languages</h3>
+                        <div class="skill-progress"></div>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="skill-header">
+                        <h3>Tools & Frameworks</h3>
+                        <div class="skill-progress"></div>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Git</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">NetBeans</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="skill-header">
+                        <h3>Currently Learning</h3>
+                        <div class="skill-progress"></div>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Django</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 35%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Web APIs</span>
+                            <div class="skill-bar">
+                                <div class="skill-level" style="width: 30%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2 data-aos="fade-up">Get in Touch</h2>
+            <div class="section-divider"></div>
+        </div>
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-up">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:dhruvgharar136@gmail.com">dhruvgharar136@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <a href="https://linkedin.com/in/dhruvgharat">linkedin.com/in/dhruvgharat</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/dhruvgharat">github.com/dhruvgharat</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>Dhruv Gharat</h3>
+                <p>Building digital solutions that make a difference</p>
+                <div class="social-links">
+                    <a href="https://github.com/dhruvgharat" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/dhruvgharat" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:dhruvgharar136@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+                <p class="copyright">&copy; 2025 Dhruv Gharat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
